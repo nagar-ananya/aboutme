@@ -1,0 +1,31 @@
+/*
+ * Custom CSS
+ */
+
+:root {
+  --bs-body-bg: var(--bs-gray-100);
+  
+}
+
+.navbar-brand {
+    color: #ff5733;
+}
+
+
+.box-container {
+    margin-left: 100px;
+    border: 1px solid green;
+}
+
+.css-box {
+    width: 300px;
+    height: 200px;
+    border: 10px solid red;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 50px;
+}
+
+.box-container .css-box {
+    background-color: lightblue;
+}
